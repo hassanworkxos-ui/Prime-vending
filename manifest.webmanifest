@@ -1,0 +1,17 @@
+{
+  "name": "Prime Vending",
+  "short_name": "Prime Vending",
+  "description": "Turn your unused floor space into monthly income. Free placement, installation, and service with monthly revenue-share payouts.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#b8860b",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

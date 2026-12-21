@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#b8860b">
+<title>Prime Vending – Earn monthly income from your location</title>
+<meta name="description" content="Prime Vending places, installs and services vending machines at your business at no cost and pays you a monthly revenue share.">
+<meta name="robots" content="index,follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' https://cdn.jsdelivr.net; connect-src 'self'; base-uri 'self'; form-action 'self' https://wa.me mailto:">
+<link rel="canonical" href="https://theprimevending.com/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+<!-- Open Graph / Twitter Cards -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prime Vending">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://theprimevending.com/">
+<meta property="og:title" content="Prime Vending – Earn monthly income from your location">
+<meta property="og:description" content="Prime Vending places, installs and services vending machines at your business at no cost and pays you a monthly revenue share.">
+<meta property="og:image" content="https://theprimevending.com/assets/hero-showcase.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prime Vending – Earn monthly income from your location">
+<meta name="twitter:description" content="Prime Vending places, installs and services vending machines at your business at no cost and pays you a monthly revenue share.">
+<meta name="twitter:image" content="https://theprimevending.com/assets/hero-showcase.jpg">
+
+<!-- Dynamic Structured Data (LocalBusiness + FAQPage synced by JS) -->
+<script type="application/ld+json" id="pv-schema">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Prime Vending","url":"https://theprimevending.com","telephone":"+1 (315) 615-8706","email":"theprimevending@gmail.com","areaServed":"United States","image":"https://theprimevending.com/assets/hero-showcase.jpg"}</script>
+
+<!-- Preload LCP Hero Image & Optimized Font Loading -->
+<link rel="preload" as="image" href="assets/hero-logo.svg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="site-root" id="site-root">
+  <a href="#home-main" class="skip-link" data-i18n="common.skipToMain">Skip to main content</a>
+  <div id="scroll-bar" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-brand" href="#home" aria-label="Prime Vending home" id="site-brand-link">
+        <span id="site-logo-slot">
+          <svg width="34" height="34" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#0f172a"/>
+            <rect x="1" y="1" width="30" height="30" rx="7" stroke="#d4af37" stroke-opacity=".65"/>
+            <path d="M8.5 22.5V9.5h5.2c2.5 0 4.1 1.4 4.1 3.7s-1.6 3.7-4.1 3.7H11.2" stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14.5 13.2l4.8 9.3 4.8-13" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span id="site-brand-text">Prime <b>Vending</b></span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main"></nav>
+
+      <div class="header-right">
+        <button type="button" id="public-theme-toggle" class="icon-btn" aria-label="Switch to dark theme" title="Switch to dark theme">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+
+        <a href="#admin" class="icon-btn" id="hdr-account-btn" data-i18n-aria="common.account" aria-label="Account" title="Account">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2.25c-4.14 0-7.5 2.46-7.5 5.5 0 .69.56 1.25 1.25 1.25h12.5c.69 0 1.25-.56 1.25-1.25 0-3.04-3.36-5.5-7.5-5.5z"/></svg>
+        </a>
+
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="common.menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAINTENANCE VIEW -->
+  <div id="maint-view" class="maint-screen" hidden>
+    <div class="maint-box">
+      <div class="eyebrow"><span class="dot"></span> <span data-i18n="maint.eyebrow">Platform Update</span></div>
+      <h1 id="maint-title" style="font-size:2.1rem;margin-bottom:12px" data-i18n="maint.title">Scheduled Maintenance</h1>
+      <p id="maint-msg" style="margin:0 auto 24px" data-i18n="maint.msg">We are currently upgrading our platform. Please check back shortly or reach us directly below.</p>
+      <div class="btns" style="justify-content:center">
+        <a class="sbtn wa js-wa-float" href="https://wa.me/13156158706" target="_blank" rel="noopener noreferrer" data-i18n="common.waUs">WhatsApp Us</a>
+        <a class="sbtn ghost" href="#admin" data-i18n="common.adminLogin">Admin Login</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CUSTOM PAGE VIEW -->
+  <main id="custom-page-main" class="custom-page-view" hidden>
+    <div class="wrap">
+      <div class="custom-page-card">
+        <a href="#home" class="sbtn ghost sm" style="margin-bottom:20px" data-i18n="common.backHome">Back to Home</a>
+        <h1 id="cp-title" style="font-size:clamp(1.9rem,4vw,2.9rem)">Page Title</h1>
+        <p id="cp-desc" style="margin-top:8px;font-size:1.05rem"></p>
+        <div id="cp-body" class="custom-page-body"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- MAIN HOMEPAGE -->
+  <main id="home-main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-orbs" id="hero-orbs" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+      </div>
+      <div class="wrap">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="dot"></span> <span id="h-eyebrow" data-i18n="hero.eyebrow">Nationwide U.S. Placement Program</span></div>
+          <h1 id="h-title" data-i18n="hero.title">Turn your floor space into monthly income.</h1>
+          <p class="lead" id="h-lead" data-i18n="hero.lead">We place a vending machine at your business, install and service it completely free, and pay you a monthly share of its revenue. Zero upfront cost, zero extra workload.</p>
+          <div class="btns">
+            <a class="sbtn" href="#contact" id="h-cta1" data-i18n="hero.cta1">Apply for a placement</a>
+            <a class="sbtn ghost" href="#how" id="h-cta2" data-i18n="hero.cta2">See how it works</a>
+            <button type="button" class="sbtn ghost" id="hero-book-btn" data-i18n="hero.ctaBook">Book a call</button>
+          </div>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.414l-7.25 7.25a1 1 0 01-1.414 0l-3.25-3.25a1 1 0 111.414-1.414l2.543 2.543 6.543-6.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span id="h-tick1" data-i18n="hero.tick1">No equipment cost</span></li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.414l-7.25 7.25a1 1 0 01-1.414 0l-3.25-3.25a1 1 0 111.414-1.414l2.543 2.543 6.543-6.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span id="h-tick2" data-i18n="hero.tick2">Revenue share paid monthly</span></li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.414l-7.25 7.25a1 1 0 01-1.414 0l-3.25-3.25a1 1 0 111.414-1.414l2.543 2.543 6.543-6.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span id="h-tick3" data-i18n="hero.tick3">We install &amp; service it</span></li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <div class="hero-frame-inner">
+              <img class="hero-logo" id="hero-img" src="assets/hero-logo.svg" width="1280" height="720" fetchpriority="high" decoding="async" alt="Prime Vending corporate monogram logo in brushed gold and charcoal">
+            </div>
+          </div>
+          <div class="float-pill fp-1">
+            <div class="fp-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+            <div><b id="h-p1t" data-i18n="hero.p1t">$0 Upfront</b><span id="h-p1s" data-i18n="hero.p1s">No purchase or install fee</span></div>
+          </div>
+          <div class="float-pill fp-2">
+            <div class="fp-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div><b id="h-p2t" data-i18n="hero.p2t">~1 Day Reply</b><span id="h-p2s" data-i18n="hero.p2s">Fast location review</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METRICS STRIP -->
+    <div class="strip" id="sec-strip">
+      <div class="wrap" id="strip-wrap"></div>
+    </div>
+
+    <!-- WHY -->
+    <section id="why" class="site-section">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="eyebrow" data-i18n="why.eyebrow">Built for Business Owners</div>
+          <h2 data-i18n="why.title">Why owners choose Prime Vending</h2>
+          <p data-i18n="why.sub">A turnkey machine that generates monthly income from unused space without adding a single task to your staff.</p>
+        </div>
+        <div class="grid4 reveal stagger" id="why-grid"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="site-section band">
+      <div class="wrap">
+        <div class="about-grid reveal">
+          <div>
+            <div class="eyebrow" data-i18n="about.eyebrow">About Us</div>
+            <h2 id="ab-title" data-i18n="about.title">About Prime Vending</h2>
+            <p id="ab-p1" data-i18n="about.p1">Prime Vending places customer-operated machines in commercial venues across the United States.</p>
+            <p id="ab-p2" data-i18n="about.p2">Our aim is simple: business owners should not have to buy equipment, manage extra staff, or chase paperwork to earn extra income from space they already have.</p>
+            <div class="about-quote" id="ab-quote" data-i18n="about.quote">“We only succeed when your location does well.”</div>
+            <div class="commit-tags" id="ab-tags"></div>
+          </div>
+          <div class="pillar-list reveal stagger" id="ab-pillars"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="site-section">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="eyebrow" data-i18n="how.eyebrow">Simple Onboarding</div>
+          <h2 data-i18n="how.title">Three steps to your first payout</h2>
+          <p data-i18n="how.sub">From your first message to your recurring monthly statement, we keep the process fast and effortless.</p>
+        </div>
+        <div class="steps reveal stagger" id="how-steps"></div>
+        <div class="sub-block reveal">
+          <h2 data-i18n="how.inclTitle">Everything is handled for you</h2>
+          <p data-i18n="how.inclSub">From the initial site review to ongoing repairs and monthly statements, our team does the heavy lifting.</p>
+          <div class="incl-grid reveal stagger" id="incl-grid"></div>
+        </div>
+        <div class="qual-box reveal">
+          <div>
+            <h3 style="color:var(--heading);font-size:1.3rem;margin-bottom:6px" data-i18n="how.qualTitle">What we look for in a location</h3>
+            <ul class="qual-list" id="qual-list"></ul>
+          </div>
+          <a class="sbtn gold" href="#contact" data-i18n="how.qualCta">Check if your spot qualifies</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATIONS -->
+    <section id="locations" class="site-section band">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="eyebrow" data-i18n="loc.eyebrow">Ideal Venues</div>
+          <h2 data-i18n="loc.title">Where Prime Vending machines fit</h2>
+          <p data-i18n="loc.sub">Click your venue type below to jump straight into a pre-filled placement application.</p>
+        </div>
+        <div class="loc-grid reveal stagger" id="loc-grid"></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="site-section">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="eyebrow" data-i18n="testi.eyebrow">Partner Feedback</div>
+          <h2 data-i18n="testi.title">Trusted by location owners</h2>
+          <p data-i18n="testi.sub">Hear from business owners earning passive monthly income with Prime Vending.</p>
+        </div>
+        <div class="testi-grid reveal stagger" id="testi-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONVERSION BANNER -->
+    <section class="cta-band" id="cta-band">
+      <div class="wrap reveal">
+        <h2 id="cta-title" data-i18n="cta.title">Have unused floor space? Let's put it to work.</h2>
+        <p id="cta-sub" data-i18n="cta.sub">No purchase cost, no maintenance headaches, and no obligation until you review and approve the terms.</p>
+        <div class="btns">
+          <a class="sbtn" href="#contact" id="cta-btn1" data-i18n="cta.btn1">Apply for a placement</a>
+          <a class="sbtn wa js-wa-float" href="https://wa.me/13156158706" target="_blank" rel="noopener noreferrer" id="cta-btn2" data-i18n="cta.btn2">Message on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="site-section band">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="eyebrow" data-i18n="faq.eyebrow">Answers</div>
+          <h2 data-i18n="faq.title">Common questions</h2>
+          <p data-i18n="faq.sub">Everything you need to know before requesting a placement.</p>
+        </div>
+        <div class="faq-grid reveal stagger" id="faq-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT & BOOKING -->
+    <section id="contact" class="site-section">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="eyebrow" data-i18n="contact.eyebrow">Get Started</div>
+          <h2 data-i18n="contact.title">Apply for a placement or book a call</h2>
+          <p data-i18n="contact.sub">Tell us about your location or pick a time that works for you. We reply within about one business day.</p>
+        </div>
+        <div class="contact-grid reveal">
+          <div class="direct-card">
+            <h3 style="color:var(--heading);margin-bottom:10px" data-i18n="contact.directTitle">Direct contact</h3>
+            <div class="direct-links">
+              <div class="direct-row"><a class="js-wa-link" href="https://wa.me/13156158706" target="_blank" rel="noopener noreferrer"><div class="d-ic wa"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></div><div><strong data-i18n="contact.wa">WhatsApp</strong><span class="js-biz-phone">+1 (315) 615-8706</span></div></a></div>
+              <div class="direct-row"><a class="js-tel-link" href="tel:+13156158706"><div class="d-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></div><div><strong data-i18n="contact.call">Call or text</strong><span class="js-biz-phone">+1 (315) 615-8706</span></div></a><button type="button" class="copy-btn" data-copy="phone" data-i18n="common.copy">Copy</button></div>
+              <div class="direct-row"><a class="js-mail-link" href="mailto:theprimevending@gmail.com"><div class="d-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></div><div><strong data-i18n="contact.email">Email</strong><span class="js-biz-email">theprimevending@gmail.com</span></div></a><button type="button" class="copy-btn" data-copy="email" data-i18n="common.copy">Copy</button></div>
+              <div class="direct-row"><a class="js-web-link" href="https://theprimevending.com" target="_blank" rel="noopener noreferrer"><div class="d-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div><div><strong data-i18n="contact.web">Website</strong><span class="js-biz-web">theprimevending.com</span></div></a></div>
+            </div>
+            <div class="sla-note"><strong data-i18n="contact.slaStrong">Fast response:</strong> <span data-i18n="contact.slaText">Applications and bookings are reviewed directly by our placement team — typical reply within 1 business day.</span></div>
+          </div>
+
+          <div class="form-shell">
+            <div class="ftabs" role="tablist">
+              <button type="button" class="ftab on" id="tab-apply" role="tab" aria-selected="true" data-i18n="contact.tabApply">Apply for Placement</button>
+              <button type="button" class="ftab" id="tab-book" role="tab" aria-selected="false" data-i18n="contact.tabBook">Book a Call / Site Visit</button>
+            </div>
+
+            <form id="f" class="site-form" novalidate>
+              <input id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;inset-inline-start:-9999px">
+              <div class="two-col">
+                <label><span data-i18n="contact.fName">Your name *</span><input id="n" maxlength="100" required autocomplete="name" data-i18n-ph="contact.fNamePh" placeholder="e.g. Alex Rivera"></label>
+                <label><span data-i18n="contact.fBiz">Business name *</span><input id="b" maxlength="120" required autocomplete="organization" data-i18n-ph="contact.fBizPh" placeholder="e.g. Corner Mart"></label>
+                <label><span data-i18n="contact.fEmail">Email *</span><input id="e" maxlength="120" type="email" required autocomplete="email" data-i18n-ph="contact.fEmailPh" placeholder="you@business.com"></label>
+                <label><span data-i18n="contact.fPhone">Phone</span><input id="p" maxlength="32" type="tel" autocomplete="tel" data-i18n-ph="contact.fPhonePh" placeholder="(555) 123-4567"></label>
+                <label><span data-i18n="contact.fState">State *</span><input id="s" maxlength="40" required autocomplete="address-level1" data-i18n-ph="contact.fStatePh" placeholder="e.g. NY, SC, TX"></label>
+                <label><span data-i18n="contact.fType">Business type</span><select id="t"></select></label>
+              </div>
+              <label><span data-i18n="contact.fMsg">Anything else we should know?</span><textarea id="m" maxlength="1000" rows="3" data-i18n-ph="contact.fMsgPh" placeholder="Foot traffic, number of locations, preferred machine spot…"></textarea></label>
+              <div id="f-err" class="slot-msg" role="alert" aria-live="polite"></div>
+              <div class="btns" style="margin-top:8px">
+                <button class="sbtn" type="submit" data-i18n="contact.submitApply">Submit application</button>
+                <button class="sbtn wa" type="button" id="wa" data-i18n="contact.sendWa">Send by WhatsApp</button>
+              </div>
+              <div id="ok" class="form-ok" role="status" aria-live="polite"></div>
+            </form>
+
+            <form id="bk-form" class="site-form" hidden novalidate>
+              <div id="bk-off-msg" class="slot-msg" hidden data-i18n="contact.bkPaused">Online appointment booking is currently paused.</div>
+              <div id="bk-fields">
+                <div class="two-col">
+                  <label><span data-i18n="contact.bkName">Your name *</span><input id="bk-n" maxlength="100" required data-i18n-ph="contact.bkNamePh" placeholder="Full name"></label>
+                  <label><span data-i18n="contact.bkBiz">Business name</span><input id="bk-b" maxlength="120" data-i18n-ph="contact.bkBizPh" placeholder="Your business"></label>
+                  <label><span data-i18n="contact.bkPhone">Phone *</span><input id="bk-p" maxlength="32" type="tel" required data-i18n-ph="contact.fPhonePh" placeholder="(555) 123-4567"></label>
+                  <label><span data-i18n="contact.bkEmail">Email</span><input id="bk-e" maxlength="120" type="email" data-i18n-ph="contact.fEmailPh" placeholder="you@business.com"></label>
+                  <label><span data-i18n="contact.bkType">Appointment type</span><select id="bk-type"></select></label>
+                  <label><span data-i18n="contact.bkDate">Preferred date *</span><input id="bk-date" type="date" required></label>
+                </div>
+                <div style="margin-bottom:16px">
+                  <span style="display:block;font-weight:500;font-size:.88rem;color:var(--heading)" data-i18n="contact.bkSlotsLabel">Available time slots *</span>
+                  <div id="bk-slots" class="slot-grid" role="group" aria-label="Available time slots"></div>
+                  <div id="bk-slot-msg" class="slot-msg" role="alert" aria-live="polite"></div>
+                </div>
+                <label><span data-i18n="contact.bkNotes">Location / notes</span><input id="bk-notes" maxlength="500" data-i18n-ph="contact.bkNotesPh" placeholder="Address or quick notes for our team"></label>
+                <div class="btns"><button class="sbtn gold" type="submit" data-i18n="contact.bkSubmit">Confirm appointment</button></div>
+                <div id="bk-ok" class="form-ok" role="status" aria-live="polite"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEGAL -->
+    <section class="legal-sec">
+      <div class="wrap">
+        <div class="legal-grid">
+          <article id="privacy" class="legal-card">
+            <h2 data-i18n="legal.privacyTitle">Privacy Policy</h2>
+            <p class="sub" data-i18n="legal.privacyDate">Last updated: December 2026</p>
+            <h3 data-i18n="legal.p1h">Information we collect</h3><p data-i18n="legal.p1b"></p>
+            <h3 data-i18n="legal.p2h">How we use it</h3><p data-i18n="legal.p2b"></p>
+            <h3 data-i18n="legal.p3h">Sharing &amp; messaging</h3><p data-i18n="legal.p3b"></p>
+            <h3 data-i18n="legal.p4h">Your choices</h3>
+            <p><span data-i18n="legal.p4b"></span> <a class="js-mail-link" href="mailto:theprimevending@gmail.com"><span class="js-biz-email">theprimevending@gmail.com</span></a>.</p>
+          </article>
+          <article id="terms" class="legal-card">
+            <h2 data-i18n="legal.termsTitle">Terms of Use</h2>
+            <p class="sub" data-i18n="legal.termsDate">Last updated: December 2026</p>
+            <h3 data-i18n="legal.t1h">Using this site</h3><p data-i18n="legal.t1b"></p>
+            <h3 data-i18n="legal.t2h">No guarantee of earnings</h3><p data-i18n="legal.t2b"></p>
+            <h3 data-i18n="legal.t3h">Local rules &amp; updates</h3><p data-i18n="legal.t3b"></p>
+            <h3 data-i18n="legal.t4h">Contact</h3>
+            <p><span data-i18n="legal.t4b"></span> <a class="js-mail-link" href="mailto:theprimevending@gmail.com"><span class="js-biz-email">theprimevending@gmail.com</span></a>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="fcols">
+        <div>
+          <b class="js-biz-name">Prime Vending</b>
+          <p data-i18n="footer.blurb">A full-service machine placement program for commercial venues across the United States.</p>
+          <div class="social-row" id="footer-social"></div>
+        </div>
+        <div>
+          <b data-i18n="footer.colExplore">Explore</b>
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#how" data-i18n="nav.how">How it works</a>
+          <a href="#locations" data-i18n="nav.locations">Locations</a>
+          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+          <span id="footer-custom-pages"></span>
+        </div>
+        <div>
+          <b data-i18n="footer.colContact">Contact</b>
+          <a class="js-wa-link" href="https://wa.me/13156158706" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.wa">WhatsApp</span> <span class="js-biz-phone ltr-val">+1 (315) 615-8706</span></a>
+          <a class="js-tel-link" href="tel:+13156158706"><span class="js-biz-phone ltr-val">+1 (315) 615-8706</span></a>
+          <a class="js-mail-link" href="mailto:theprimevending@gmail.com"><span class="js-biz-email ltr-val">theprimevending@gmail.com</span></a>
+        </div>
+        <div>
+          <b data-i18n="footer.colLegal">Legal &amp; Access</b>
+          <a href="#privacy" data-i18n="legal.privacyTitle">Privacy Policy</a>
+          <a href="#terms" data-i18n="legal.termsTitle">Terms of Use</a>
+          <a href="#contact" data-i18n="footer.applyLink">Apply for a placement</a>
+        </div>
+      </div>
+      <div class="legal-bar">
+        <span>© <span class="js-year">2026</span> <span class="js-biz-name">Prime Vending</span> · <span class="js-biz-web ltr-val">theprimevending.com</span></span>
+        <span data-i18n="footer.avail">Availability depends on local rules.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="totop" type="button" data-i18n-aria="common.backToTop" aria-label="Back to top"><svg class="ring-svg" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="var(--line)" stroke-width="2"/><circle class="ring-prog" id="totop-ring" cx="24" cy="24" r="22" fill="none" stroke-width="2.4" stroke-dasharray="138.23" stroke-dashoffset="138.23"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg></button>
+  <a class="wafloat js-wa-float" href="https://wa.me/13156158706" target="_blank" rel="noopener noreferrer" data-i18n-aria="common.chatWa" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span data-i18n="common.chatWa">Chat on WhatsApp</span>
+  </a>
+
+  <div id="pv-toast" role="status" aria-live="polite"></div>
+
+  <div id="adm-preview-bar" hidden>
+    <span data-i18n="common.adminPreview">Admin Preview</span>
+    <a href="#admin" class="sbtn sm" style="padding:5px 12px;font-size:.78rem" data-i18n="common.backAdmin">Back to Admin</a>
+  </div>
+</div>
+
+<!-- ADMIN PANEL OVERLAY (Assets lazy-loaded only when #admin is visited) -->
+<div id="adm-panel"><div id="app"></div></div>
+
+<script src="js/i18n-core.js"></script>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
